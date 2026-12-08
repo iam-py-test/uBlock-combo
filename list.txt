@@ -1,7 +1,7 @@
 ! Title: iam-py-test's Combo List
 ! Expires: 1 day
 ! Script last updated: 15/1/2026
-! Last updated: 07/12/2026
+! Last updated: 08/12/2026
 ! Homepage: https://github.com/iam-py-test/uBlock-combo
 ! the Python script and my two lists are under CC0 
 ! for Dandelion Sprout's Anti-Malware List and The Actually Legitimate URL Shortener Tool, see https://github.com/DandelionSprout/adfilt/blob/master/LICENSE.md
@@ -358,14 +358,36 @@ $all,ipaddress=213.227.149.211
 ||199.59.243.222^$doc
 ||213.227.149.208^$all
 ||213.227.149.211^$all
-||redddit.com^$all
-||redit.com^$all
-||reditt.com^$all
-||reddtt.com^$all
-||reddtit.com^$all
+||redddit.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||redit.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||reditt.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||reddtt.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||reddtit.com^$all,domain=~you-were-likely-looking-for-reddit.com
 ||mirappe.com^$all
-||rreddit.com^$all
-||reddt.com^$all
+||rreddit.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||reddt.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||erddit.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||rddit.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||rdedit.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||rdett.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||reddi.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||reddiit.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||reddit.net^$all,domain=~you-were-likely-looking-for-reddit.com
+||reddit.org^$all,domain=~you-were-likely-looking-for-reddit.com
+||redditt.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||redtid.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||reeddit.com^$all,domain=~you-were-likely-looking-for-reddit.com
+||choto.click^$all
+||lotto60.com^$all
+||shopli.city^$all
+||technologycomputingdir.com^$all
+||zairuc.com^$all
+||103.224.182.220^$all
+||167.99.154.23^$all
+||207.154.244.157^$all
+$all,ipaddress=103.224.182.220
+$all,ipaddress=167.99.154.23
+$all,ipaddress=207.154.244.157
 ||ortrun-adi.com^$all
 ||paramonos-oha.com^$all
 ||roamingclicks.com^$all
@@ -10525,7 +10547,6 @@ $all,ipaddress=204.194.54.*
 ||shieldedprivacyapp.com^$all
 ||shieldedwebaccess.com^$all
 ||shieldonlineaccess.com^$all
-||shopli.city^$all
 ||showmelocal.com^$all
 ||softprivacydefender.com^$all
 ||softprivacyshield.com^$all
@@ -20088,10 +20109,12 @@ utm_source=PWNgames$document,domain=opera.com
 ||rockvbn.com^$document
 ||rbxtips2026-v7.blogspot.com^$all
 ||rbxtips2026-v49.blogspot.com^$all
+||rbxtips2026-vn8.blogspot.com^$all
 ||rbxtips2026-*.blogspot.com^$document
 ||healthnewser.com^$document
 ||onhealthdigest.com^$document
 ||myvapocepthealth.online^$document
+||nqslmtuswqdz.com^
 ||totalav.com^$document
 ||ssprotectltd.com^$all
 ||protected-net.breezy.hr^$document
@@ -24451,6 +24474,11 @@ $doc,removeparam=_su_rec_id,domain=joinmastodon.org|oldphoneworks.com
 ||wealthsimple.com^$doc,removeparam=ajs_aid
 ref=liberalcurrents.com$doc,removeparam=ref
 ||thehub.ca^$doc,removeparam=hubcta
+||opentable.ca^$doc,removeparam=ot_marketing
+||opentable.com^$doc,removeparam=avt
+||opentable.com^$doc,removeparam=corrid
+.com/*/status/$doc,removeparam=a,domain=twitter.com|x.com
+.com/*/status/$doc,removeparam=s,domain=twitter.com|x.com
 $removeparam=w,domain=files.wordpress.com|store.playstation.com|s-microsoft.com|store-images.microsoft.com|dr.dk|if.com.au
 $removeparam=h,domain=files.wordpress.com|store.playstation.com|s-microsoft.com|store-images.microsoft.com|dr.dk
 $removeparam=width,domain=i-viaplay.com.akamaized.net|media.discordapp.net|tvno.nu

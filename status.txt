@@ -1,5 +1,5 @@
 Stats:
-24485 entries added
-547 redundant entries removed
-19169 domains added
+24513 entries added
+548 redundant entries removed
+19171 domains added
 717 subdomains added
