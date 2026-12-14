@@ -1,7 +1,7 @@
 ! Title: iam-py-test's Combo List
 ! Expires: 1 day
 ! Script last updated: 15/1/2026
-! Last updated: 13/12/2026
+! Last updated: 14/12/2026
 ! Homepage: https://github.com/iam-py-test/uBlock-combo
 ! the Python script and my two lists are under CC0 
 ! for Dandelion Sprout's Anti-Malware List and The Actually Legitimate URL Shortener Tool, see https://github.com/DandelionSprout/adfilt/blob/master/LICENSE.md
@@ -20116,6 +20116,7 @@ utm_source=PWNgames$document,domain=opera.com
 ||onhealthdigest.com^$document
 ||myvapocepthealth.online^$document
 ||nqslmtuswqdz.com^
+||strippedfilm.com^$document
 ||totalav.com^$document
 ||ssprotectltd.com^$all
 ||protected-net.breezy.hr^$document
@@ -22676,7 +22677,6 @@ $removeparam=_rdc
 ||instagram.com^$doc,removeparam=target_user_id
 $removeparam=cp_ksver
 $removeparam=biw
-$removeparam=bih
 ||google.$removeparam=ved
 @@||google.*/url?$removeparam=ved
 $removeparam=usg,domain=~translate.googleusercontent.com|~google.*
@@ -22720,7 +22720,6 @@ $removeparam=uact,domain=www.google.*|ipv6.google.com
 ||support.google.com^$removeparam=ref_topic
 $removeparam=_x_tr_pto
 ||google.$doc,removeparam=/^sa=X$/
-||google.$doc,removeparam=/^sa=N$/
 ||support.google.com^$doc,removeparam=sjid
 $doc,removeparam=gs_lp,domain=www.google.*|ipv6.google.com
 ||www.google.*/search$removeparam=oq,doc
@@ -22747,8 +22746,6 @@ $doc,removeparam=sca_upv,domain=www.google.*|ipv6.google.com
 ||ipv6.google.com^$doc,removeparam=zx
 ||myaccount.google.com^$removeparam=source
 ||translate.google.com^$removeparam=/^tab=TT$/
-||www.google.$doc,removeparam=sstk
-||ipv6.google.com^$doc,removeparam=sstk
 ://www.google.$removeparam=/^num=\d{2,}$/
 ://ipv6.google.com^$removeparam=/^num=\d{2,}$/
 ://www.google.$removeparam=aep
