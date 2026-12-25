@@ -1,7 +1,7 @@
 ! Title: iam-py-test's Combo List
 ! Expires: 1 day
 ! Script last updated: 15/1/2026
-! Last updated: 24/12/2026
+! Last updated: 25/12/2026
 ! Homepage: https://github.com/iam-py-test/uBlock-combo
 ! the Python script and my two lists are under CC0 
 ! for Dandelion Sprout's Anti-Malware List and The Actually Legitimate URL Shortener Tool, see https://github.com/DandelionSprout/adfilt/blob/master/LICENSE.md
@@ -20112,11 +20112,22 @@ utm_source=PWNgames$document,domain=opera.com
 ||rbxtips2026-vn8.blogspot.com^$all
 ||rbxtips2026-iv4.blogspot.com^$all
 ||rbxtips2026-*.blogspot.com^$document
+||rbxtips-v04.blogspot.com^$all
+||rbxtips-*.blogspot.com^$document
 ||healthnewser.com^$document
 ||onhealthdigest.com^$document
 ||myvapocepthealth.online^$document
 ||nqslmtuswqdz.com^
 ||strippedfilm.com^$document
+||frdatesst.com^$document
+||matchnightspot.cyou^$document
+||genuinematurebond.com^$document
+||matureflirtsnearby.com^$document
+||casualpleasure.com^$document
+||auflowst.com^$document
+||quickflirtmeet.com^$document
+||kissflirthub.mom^$all
+||sweetlovekiss.com^$document
 ||totalav.com^$document
 ||ssprotectltd.com^$all
 ||protected-net.breezy.hr^$document
@@ -23397,7 +23408,7 @@ $removeparam=referer,doc,domain=bodykind.com|clink2.com|dlink2.com|nitter.net
 ||officemonster.co.uk^$removeparam=/^fo_.*$/
 ||analytics.bluekai.com^$removeparam=phint
 ||hao123.com^$removeparam=tn
-||lazada.$removeparam=dsource
+$removeparam=dsource,domain=lazada.*|z-library.sk
 ||lazada.$removeparam=laz_share_info
 ||lazada.$removeparam=laz_token
 ||lazada.$removeparam=exlaz
@@ -24476,6 +24487,7 @@ ref=liberalcurrents.com$doc,removeparam=ref
 ||opentable.com^$doc,removeparam=corrid
 .com/*/status/$doc,removeparam=a,domain=twitter.com|x.com
 .com/*/status/$doc,removeparam=s,domain=twitter.com|x.com
+||github.com^$removeparam=notification_id
 $removeparam=w,domain=files.wordpress.com|store.playstation.com|s-microsoft.com|store-images.microsoft.com|dr.dk|if.com.au
 $removeparam=h,domain=files.wordpress.com|store.playstation.com|s-microsoft.com|store-images.microsoft.com|dr.dk
 $removeparam=width,domain=i-viaplay.com.akamaized.net|media.discordapp.net|tvno.nu
