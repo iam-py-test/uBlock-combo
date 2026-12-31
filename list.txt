@@ -1,7 +1,7 @@
 ! Title: iam-py-test's Combo List
 ! Expires: 1 day
 ! Script last updated: 15/1/2026
-! Last updated: 30/12/2026
+! Last updated: 31/12/2026
 ! Homepage: https://github.com/iam-py-test/uBlock-combo
 ! the Python script and my two lists are under CC0 
 ! for Dandelion Sprout's Anti-Malware List and The Actually Legitimate URL Shortener Tool, see https://github.com/DandelionSprout/adfilt/blob/master/LICENSE.md
@@ -21595,7 +21595,7 @@ $removeparam=intcmp
 $removeparam=sourceid,domain=~google.*|~youtube.com|~35.190.94.206|~206.94.190.35.bc.googleusercontent.com
 $doc,removeparam=/^sharedid=.*$/i
 $removeparam=affiliates_ad_id
-$removeparam=campaign_id,domain=~kochava.com|~unisportstore.*
+$removeparam=campaign_id,domain=~kochava.com|~unisportstore.*|~harnessgiving.org
 $removeparam=wmlspartner
 $removeparam=wpa_bd
 $removeparam=wpa_pg_seller_id
